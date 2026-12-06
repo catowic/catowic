@@ -6,7 +6,7 @@
 
 ---
 
-## 👋 About Me
+##  About Me
 
 I'm catowic as you can see.
 I'm a Computer Engineering student who enjoys learning
@@ -20,7 +20,7 @@ and building things with code.
 
 ---
 
-## 💡 My Interests
+##  My Interests
 
 - Programming & Algorithms
 - Game Development 
@@ -31,7 +31,7 @@ and building things with code.
 
 ---
 
-## 📚 Currently Learning
+##  Currently Learning
 
 - Python
 - C
@@ -46,9 +46,9 @@ and building things with code.
 
 ---
 
-## 🚀 Projects
+##  Projects
 
-### 📖 CATOProject
+###  CATOProject
 
 A local desktop EPUB reader project focused on creating a clean
 and comfortable reading experience.
@@ -57,7 +57,7 @@ and comfortable reading experience.
 
 ---
 
-### 🎮 GlassVeins
+###  GlassVeins
 
 A psychological horror game project focusing on storytelling,
 exploration and atmosphere.
@@ -66,17 +66,17 @@ exploration and atmosphere.
 
 ---
 
-### 🐍 Python Projects
+###  Python Projects
 
 A collection of small Python projects created while learning
 programming, algorithms and problem solving.
 
 ---
 
-## 🧩 LeetCode
+##  LeetCode
 
 [![LeetCode Stats](https://leetcard.jacoblin.cool/catowic?theme=dark&border_radius=0)](https://leetcode.com/)
 
 ---
 
-✨ Play. Sleep. Repeat.
+ Play. Sleep. Repeat.
